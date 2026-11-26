@@ -1,0 +1,251 @@
+```css
+/* RESET */
+* {
+    box-sizing: border-box;
+}
+
+html, body, h1, h2, h3, h4, p {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f5f7;
+    color: #333;
+}
+
+/* CABEÇALHO */
+.header_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    width: 100%;
+    padding: 25px;
+
+    background-color: #ffffff;
+    color: #333;
+
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.header_container img {
+    width: 55px;
+    margin: 0;
+}
+
+.header_container h1 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* BOTÃO DE NOVA PUBLICAÇÃO */
+.button_post_container {
+    max-width: 900px;
+    margin: 25px auto 10px;
+    padding: 15px;
+
+    text-align: right;
+}
+
+.button_post_container button {
+    background-color: #4caf78;
+    color: white;
+
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 20px;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+.button_post_container button:hover {
+    background-color: #3d9665;
+}
+
+/* CONTAINER DAS PUBLICAÇÕES */
+.posts_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+/* CARD DA PUBLICAÇÃO */
+.post_container {
+    width: 100%;
+
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    padding: 20px;
+
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.post_container h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.post_container p {
+    text-align: justify;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.post_container span {
+    display: block;
+    text-align: right;
+
+    font-size: 12px;
+    color: #999;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10;
+
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+/* CONTEÚDO DO MODAL */
+.modal-content {
+    background-color: #ffffff;
+
+    margin: 10% auto;
+    padding: 25px;
+
+    border: none;
+    border-radius: 12px;
+
+    width: 90%;
+    max-width: 550px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* BOTÃO FECHAR */
+.close {
+    display: block;
+    text-align: right;
+
+    color: #999;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: #333;
+    cursor: pointer;
+}
+
+/* FORMULÁRIO */
+.form_post_container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+}
+
+.form_post_container h4 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* CAMPOS */
+.form_post_container input {
+    width: 100%;
+
+    margin: 8px 0;
+    padding: 12px;
+
+    border-radius: 8px;
+    border: 1px solid #ddd;
+
+    font-size: 15px;
+    outline: none;
+}
+
+.form_post_container input:focus {
+    border-color: #4caf78;
+}
+
+/* BOTÃO POSTAR */
+.form_post_container button {
+    background-color: #4caf78;
+    color: white;
+
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px;
+    width: 130px;
+
+    margin-top: 15px;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+.form_post_container button:hover {
+    background-color: #3d9665;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    .header_container {
+        padding: 20px 10px;
+    }
+
+    .header_container h1 {
+        font-size: 18px;
+    }
+
+    .header_container img {
+        width: 40px;
+    }
+
+    .button_post_container {
+        margin: 15px;
+    }
+
+    .posts_container {
+        padding: 10px;
+    }
+
+    .post_container {
+        padding: 15px;
+    }
+
+    .modal-content {
+        margin: 25% auto;
+        padding: 20px;
+    }
+}
+```
